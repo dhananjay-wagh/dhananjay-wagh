@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="380" height="54" viewBox="0 0 380 54" role="img" aria-labelledby="greeting">
   <title id="greeting">Hi, I’m Dhananjay</title>
   <style>
-    @keyframes type { from { transform: scaleX(0); } to { transform: scaleX(1); } }
-    @keyframes move-cursor { from { transform: translateX(0); } to { transform: translateX(306px); } }
+    @keyframes type { 0% { transform: scaleX(0); } 35%, 100% { transform: scaleX(1); } }
+    @keyframes move-cursor { 0% { transform: translateX(0); } 35%, 100% { transform: translateX(306px); } }
     .cursor { display: none; }
     @media (prefers-reduced-motion: no-preference) {
-      .reveal { transform-origin: 35px 0; animation: type 1.65s steps(17, end) both; }
-      .cursor { display: inline; animation: move-cursor 1.65s steps(17, end) forwards; }
+      .reveal { transform-origin: 35px 0; animation: type 5s steps(17, end) infinite; }
+      .cursor { display: inline; animation: move-cursor 5s steps(17, end) infinite; }
     }
   </style>
   <defs><clipPath id="typing"><rect class="reveal" x="35" y="0" width="310" height="54"/></clipPath></defs>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="38" viewBox="0 0 144 38" role="img" aria-label="Browse my projects">
+  <rect x=".5" y=".5" width="143" height="37" rx="9" fill="#201d37" stroke="#b59bff"/>
+  <path d="M16 19h10m-4-4 4 4-4 4" stroke="#91e4cf" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="34" y="24" fill="#f5f4fc" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="600">Browse projects</text>
+</svg>

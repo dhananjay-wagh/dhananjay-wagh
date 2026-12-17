@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira%20Code&amp;weight=700&amp;size=30&amp;duration=2100&amp;pause=2400&amp;color=6366F1&amp;center=true&amp;vCenter=true&amp;width=380&amp;height=54&amp;lines=Hi%2C%20I%E2%80%99m%20Dhananjay%20%F0%9F%91%8B" alt="Hi, I’m Dhananjay 👋" width="380" height="54" />
+  <img src="./assets/typing-greeting.svg" alt="Hi, I’m Dhananjay" width="380" height="54" />
 </h1>
 
 <p align="center">

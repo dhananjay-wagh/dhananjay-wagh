@@ -11,9 +11,8 @@
   <a href="https://github.com/dhananjay-wagh?tab=repositories">Browse my projects ↗</a>
 </p>
 
-### What I’m building
+### Featured project
 
 - **[AI PR Reviewer](https://github.com/dhananjay-wagh/ai-pr-reviewer)** · A FastAPI service that reviews GitHub pull requests and checks suggested comments against the actual diff before posting.
-- **[Voice Agent](https://github.com/dhananjay-wagh/voice-agent)** · A collaborative LiveKit demo for a voice receptionist you can interrupt mid-answer.
 
 **Stack:** Python · FastAPI · SQL · Git
